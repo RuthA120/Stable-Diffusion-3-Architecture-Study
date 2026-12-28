@@ -1,0 +1,161 @@
+run_tag,time_shift,checkpoint,prompt_id,prompt,seed_index,seed,sampler,steps,guidance,width,height,status,seconds,file
+baseline,1.0,model_ema_675000s.pkl,1,A beautiful mountain landscape.,0,42,euler,30,6.0,512,512,OK,14.1,prompt_0001_s0.png
+baseline,1.0,model_ema_675000s.pkl,1,A beautiful mountain landscape.,1,1042,euler,30,6.0,512,512,OK,5.6,prompt_0001_s1.png
+baseline,1.0,model_ema_675000s.pkl,1,A beautiful mountain landscape.,2,2042,euler,30,6.0,512,512,OK,5.6,prompt_0001_s2.png
+baseline,1.0,model_ema_675000s.pkl,1,A beautiful mountain landscape.,3,3042,euler,30,6.0,512,512,OK,5.6,prompt_0001_s3.png
+baseline,1.0,model_ema_675000s.pkl,2,A crab on the beach with sunglasses,0,43,euler,30,6.0,512,512,OK,5.6,prompt_0002_s0.png
+baseline,1.0,model_ema_675000s.pkl,2,A crab on the beach with sunglasses,1,1043,euler,30,6.0,512,512,OK,5.6,prompt_0002_s1.png
+baseline,1.0,model_ema_675000s.pkl,2,A crab on the beach with sunglasses,2,2043,euler,30,6.0,512,512,OK,5.6,prompt_0002_s2.png
+baseline,1.0,model_ema_675000s.pkl,2,A crab on the beach with sunglasses,3,3043,euler,30,6.0,512,512,OK,5.6,prompt_0002_s3.png
+baseline,1.0,model_ema_675000s.pkl,3,A goldfish with a purple face and orange body swims over a bed of rocks in an aquarium,0,44,euler,30,6.0,512,512,OK,5.6,prompt_0003_s0.png
+baseline,1.0,model_ema_675000s.pkl,3,A goldfish with a purple face and orange body swims over a bed of rocks in an aquarium,1,1044,euler,30,6.0,512,512,OK,5.6,prompt_0003_s1.png
+baseline,1.0,model_ema_675000s.pkl,3,A goldfish with a purple face and orange body swims over a bed of rocks in an aquarium,2,2044,euler,30,6.0,512,512,OK,5.6,prompt_0003_s2.png
+baseline,1.0,model_ema_675000s.pkl,3,A goldfish with a purple face and orange body swims over a bed of rocks in an aquarium,3,3044,euler,30,6.0,512,512,OK,5.6,prompt_0003_s3.png
+baseline,1.0,model_ema_675000s.pkl,4,A goldfish with a white face and orange body swims over a bed of rocks in an aquarium,0,45,euler,30,6.0,512,512,OK,5.6,prompt_0004_s0.png
+baseline,1.0,model_ema_675000s.pkl,4,A goldfish with a white face and orange body swims over a bed of rocks in an aquarium,1,1045,euler,30,6.0,512,512,OK,5.6,prompt_0004_s1.png
+baseline,1.0,model_ema_675000s.pkl,4,A goldfish with a white face and orange body swims over a bed of rocks in an aquarium,2,2045,euler,30,6.0,512,512,OK,5.6,prompt_0004_s2.png
+baseline,1.0,model_ema_675000s.pkl,4,A goldfish with a white face and orange body swims over a bed of rocks in an aquarium,3,3045,euler,30,6.0,512,512,OK,5.6,prompt_0004_s3.png
+baseline,1.0,model_ema_675000s.pkl,5,A golden retriever with sunglasses playing the saxophone,0,46,euler,30,6.0,512,512,OK,5.6,prompt_0005_s0.png
+baseline,1.0,model_ema_675000s.pkl,5,A golden retriever with sunglasses playing the saxophone,1,1046,euler,30,6.0,512,512,OK,5.6,prompt_0005_s1.png
+baseline,1.0,model_ema_675000s.pkl,5,A golden retriever with sunglasses playing the saxophone,2,2046,euler,30,6.0,512,512,OK,5.6,prompt_0005_s2.png
+baseline,1.0,model_ema_675000s.pkl,5,A golden retriever with sunglasses playing the saxophone,3,3046,euler,30,6.0,512,512,OK,5.6,prompt_0005_s3.png
+baseline,1.0,model_ema_675000s.pkl,6,An old rusted robot wearing pants and a jacket riding skis in a supermarket,0,47,euler,30,6.0,512,512,OK,5.6,prompt_0006_s0.png
+baseline,1.0,model_ema_675000s.pkl,6,An old rusted robot wearing pants and a jacket riding skis in a supermarket,1,1047,euler,30,6.0,512,512,OK,5.6,prompt_0006_s1.png
+baseline,1.0,model_ema_675000s.pkl,6,An old rusted robot wearing pants and a jacket riding skis in a supermarket,2,2047,euler,30,6.0,512,512,OK,5.6,prompt_0006_s2.png
+baseline,1.0,model_ema_675000s.pkl,6,An old rusted robot wearing pants and a jacket riding skis in a supermarket,3,3047,euler,30,6.0,512,512,OK,5.6,prompt_0006_s3.png
+baseline,1.0,model_ema_675000s.pkl,7,"Three cyclists, one in the lead, speed down a dirt track marked with red and white tape, surrounded by spectators and a wooden background with trees and greenery",0,48,euler,30,6.0,512,512,OK,5.6,prompt_0007_s0.png
+baseline,1.0,model_ema_675000s.pkl,7,"Three cyclists, one in the lead, speed down a dirt track marked with red and white tape, surrounded by spectators and a wooden background with trees and greenery",1,1048,euler,30,6.0,512,512,OK,5.6,prompt_0007_s1.png
+baseline,1.0,model_ema_675000s.pkl,7,"Three cyclists, one in the lead, speed down a dirt track marked with red and white tape, surrounded by spectators and a wooden background with trees and greenery",2,2048,euler,30,6.0,512,512,OK,5.6,prompt_0007_s2.png
+baseline,1.0,model_ema_675000s.pkl,7,"Three cyclists, one in the lead, speed down a dirt track marked with red and white tape, surrounded by spectators and a wooden background with trees and greenery",3,3048,euler,30,6.0,512,512,OK,5.6,prompt_0007_s3.png
+baseline,1.0,model_ema_675000s.pkl,8,A mushroom taking a selfie in front of a beautiful snowy mountain landscape with,0,49,euler,30,6.0,512,512,OK,5.6,prompt_0008_s0.png
+baseline,1.0,model_ema_675000s.pkl,8,A mushroom taking a selfie in front of a beautiful snowy mountain landscape with,1,1049,euler,30,6.0,512,512,OK,5.6,prompt_0008_s1.png
+baseline,1.0,model_ema_675000s.pkl,8,A mushroom taking a selfie in front of a beautiful snowy mountain landscape with,2,2049,euler,30,6.0,512,512,OK,5.6,prompt_0008_s2.png
+baseline,1.0,model_ema_675000s.pkl,8,A mushroom taking a selfie in front of a beautiful snowy mountain landscape with,3,3049,euler,30,6.0,512,512,OK,5.6,prompt_0008_s3.png
+baseline,1.0,model_ema_675000s.pkl,9,An image of a fox in the snow,0,50,euler,30,6.0,512,512,OK,5.6,prompt_0009_s0.png
+baseline,1.0,model_ema_675000s.pkl,9,An image of a fox in the snow,1,1050,euler,30,6.0,512,512,OK,5.6,prompt_0009_s1.png
+baseline,1.0,model_ema_675000s.pkl,9,An image of a fox in the snow,2,2050,euler,30,6.0,512,512,OK,5.6,prompt_0009_s2.png
+baseline,1.0,model_ema_675000s.pkl,9,An image of a fox in the snow,3,3050,euler,30,6.0,512,512,OK,5.6,prompt_0009_s3.png
+baseline,1.0,model_ema_675000s.pkl,10,"Anime neko girl with cat ears, cinematic, amazing background, magic",0,51,euler,30,6.0,512,512,OK,5.6,prompt_0010_s0.png
+baseline,1.0,model_ema_675000s.pkl,10,"Anime neko girl with cat ears, cinematic, amazing background, magic",1,1051,euler,30,6.0,512,512,OK,5.6,prompt_0010_s1.png
+baseline,1.0,model_ema_675000s.pkl,10,"Anime neko girl with cat ears, cinematic, amazing background, magic",2,2051,euler,30,6.0,512,512,OK,5.6,prompt_0010_s2.png
+baseline,1.0,model_ema_675000s.pkl,10,"Anime neko girl with cat ears, cinematic, amazing background, magic",3,3051,euler,30,6.0,512,512,OK,5.6,prompt_0010_s3.png
+baseline,1.0,model_ema_675000s.pkl,11,Cat taking a selfie in front of a beautiful snowy mountain landscape with,0,52,euler,30,6.0,512,512,OK,5.6,prompt_0011_s0.png
+baseline,1.0,model_ema_675000s.pkl,11,Cat taking a selfie in front of a beautiful snowy mountain landscape with,1,1052,euler,30,6.0,512,512,OK,5.6,prompt_0011_s1.png
+baseline,1.0,model_ema_675000s.pkl,11,Cat taking a selfie in front of a beautiful snowy mountain landscape with,2,2052,euler,30,6.0,512,512,OK,5.6,prompt_0011_s2.png
+baseline,1.0,model_ema_675000s.pkl,11,Cat taking a selfie in front of a beautiful snowy mountain landscape with,3,3052,euler,30,6.0,512,512,OK,5.6,prompt_0011_s3.png
+baseline,1.0,model_ema_675000s.pkl,12,Realistic cat playing with a ball of yarn,0,53,euler,30,6.0,512,512,OK,5.6,prompt_0012_s0.png
+baseline,1.0,model_ema_675000s.pkl,12,Realistic cat playing with a ball of yarn,1,1053,euler,30,6.0,512,512,OK,5.6,prompt_0012_s1.png
+baseline,1.0,model_ema_675000s.pkl,12,Realistic cat playing with a ball of yarn,2,2053,euler,30,6.0,512,512,OK,5.6,prompt_0012_s2.png
+baseline,1.0,model_ema_675000s.pkl,12,Realistic cat playing with a ball of yarn,3,3053,euler,30,6.0,512,512,OK,5.6,prompt_0012_s3.png
+baseline,1.0,model_ema_675000s.pkl,13,Sprouts in the shape of text ‘Imagen’ coming out of a fairytale book.,0,54,euler,30,6.0,512,512,OK,5.6,prompt_0013_s0.png
+baseline,1.0,model_ema_675000s.pkl,13,Sprouts in the shape of text ‘Imagen’ coming out of a fairytale book.,1,1054,euler,30,6.0,512,512,OK,5.5,prompt_0013_s1.png
+baseline,1.0,model_ema_675000s.pkl,13,Sprouts in the shape of text ‘Imagen’ coming out of a fairytale book.,2,2054,euler,30,6.0,512,512,OK,5.6,prompt_0013_s2.png
+baseline,1.0,model_ema_675000s.pkl,13,Sprouts in the shape of text ‘Imagen’ coming out of a fairytale book.,3,3054,euler,30,6.0,512,512,OK,5.5,prompt_0013_s3.png
+baseline,1.0,model_ema_675000s.pkl,14,A photo of a Shiba Inu dog with a backpack riding a bike. It is wearing sunglasses and a beach hat.,0,55,euler,30,6.0,512,512,OK,5.6,prompt_0014_s0.png
+baseline,1.0,model_ema_675000s.pkl,14,A photo of a Shiba Inu dog with a backpack riding a bike. It is wearing sunglasses and a beach hat.,1,1055,euler,30,6.0,512,512,OK,5.6,prompt_0014_s1.png
+baseline,1.0,model_ema_675000s.pkl,14,A photo of a Shiba Inu dog with a backpack riding a bike. It is wearing sunglasses and a beach hat.,2,2055,euler,30,6.0,512,512,OK,5.6,prompt_0014_s2.png
+baseline,1.0,model_ema_675000s.pkl,14,A photo of a Shiba Inu dog with a backpack riding a bike. It is wearing sunglasses and a beach hat.,3,3055,euler,30,6.0,512,512,OK,5.6,prompt_0014_s3.png
+baseline,1.0,model_ema_675000s.pkl,15,A high contrast portrait of a very happy fuzzy panda dressed as a chef in a high end kitchen making dough. There is a painting of flowers on the wall behind him.,0,56,euler,30,6.0,512,512,OK,5.6,prompt_0015_s0.png
+baseline,1.0,model_ema_675000s.pkl,15,A high contrast portrait of a very happy fuzzy panda dressed as a chef in a high end kitchen making dough. There is a painting of flowers on the wall behind him.,1,1056,euler,30,6.0,512,512,OK,5.6,prompt_0015_s1.png
+baseline,1.0,model_ema_675000s.pkl,15,A high contrast portrait of a very happy fuzzy panda dressed as a chef in a high end kitchen making dough. There is a painting of flowers on the wall behind him.,2,2056,euler,30,6.0,512,512,OK,5.6,prompt_0015_s2.png
+baseline,1.0,model_ema_675000s.pkl,15,A high contrast portrait of a very happy fuzzy panda dressed as a chef in a high end kitchen making dough. There is a painting of flowers on the wall behind him.,3,3056,euler,30,6.0,512,512,OK,5.6,prompt_0015_s3.png
+baseline,1.0,model_ema_675000s.pkl,16,Teddy bear swimming at the Olympics 400m Butterfly event.,0,57,euler,30,6.0,512,512,OK,5.6,prompt_0016_s0.png
+baseline,1.0,model_ema_675000s.pkl,16,Teddy bear swimming at the Olympics 400m Butterfly event.,1,1057,euler,30,6.0,512,512,OK,5.6,prompt_0016_s1.png
+baseline,1.0,model_ema_675000s.pkl,16,Teddy bear swimming at the Olympics 400m Butterfly event.,2,2057,euler,30,6.0,512,512,OK,5.6,prompt_0016_s2.png
+baseline,1.0,model_ema_675000s.pkl,16,Teddy bear swimming at the Olympics 400m Butterfly event.,3,3057,euler,30,6.0,512,512,OK,5.6,prompt_0016_s3.png
+baseline,1.0,model_ema_675000s.pkl,17,A cute corgi lives in a house made out of sushi.,0,58,euler,30,6.0,512,512,OK,5.6,prompt_0017_s0.png
+baseline,1.0,model_ema_675000s.pkl,17,A cute corgi lives in a house made out of sushi.,1,1058,euler,30,6.0,512,512,OK,5.6,prompt_0017_s1.png
+baseline,1.0,model_ema_675000s.pkl,17,A cute corgi lives in a house made out of sushi.,2,2058,euler,30,6.0,512,512,OK,5.6,prompt_0017_s2.png
+baseline,1.0,model_ema_675000s.pkl,17,A cute corgi lives in a house made out of sushi.,3,3058,euler,30,6.0,512,512,OK,5.6,prompt_0017_s3.png
+baseline,1.0,model_ema_675000s.pkl,18,A cute sloth holding a small treasure chest. A bright golden glow is coming from the chest.,0,59,euler,30,6.0,512,512,OK,5.6,prompt_0018_s0.png
+baseline,1.0,model_ema_675000s.pkl,18,A cute sloth holding a small treasure chest. A bright golden glow is coming from the chest.,1,1059,euler,30,6.0,512,512,OK,5.5,prompt_0018_s1.png
+baseline,1.0,model_ema_675000s.pkl,18,A cute sloth holding a small treasure chest. A bright golden glow is coming from the chest.,2,2059,euler,30,6.0,512,512,OK,5.6,prompt_0018_s2.png
+baseline,1.0,model_ema_675000s.pkl,18,A cute sloth holding a small treasure chest. A bright golden glow is coming from the chest.,3,3059,euler,30,6.0,512,512,OK,5.6,prompt_0018_s3.png
+baseline,1.0,model_ema_675000s.pkl,19,A brain riding a rocketship heading towards the moon.,0,60,euler,30,6.0,512,512,OK,5.5,prompt_0019_s0.png
+baseline,1.0,model_ema_675000s.pkl,19,A brain riding a rocketship heading towards the moon.,1,1060,euler,30,6.0,512,512,OK,5.6,prompt_0019_s1.png
+baseline,1.0,model_ema_675000s.pkl,19,A brain riding a rocketship heading towards the moon.,2,2060,euler,30,6.0,512,512,OK,5.5,prompt_0019_s2.png
+baseline,1.0,model_ema_675000s.pkl,19,A brain riding a rocketship heading towards the moon.,3,3060,euler,30,6.0,512,512,OK,5.6,prompt_0019_s3.png
+baseline,1.0,model_ema_675000s.pkl,20,A dragon fruit wearing karate belt in the snow,0,61,euler,30,6.0,512,512,OK,5.5,prompt_0020_s0.png
+baseline,1.0,model_ema_675000s.pkl,20,A dragon fruit wearing karate belt in the snow,1,1061,euler,30,6.0,512,512,OK,5.6,prompt_0020_s1.png
+baseline,1.0,model_ema_675000s.pkl,20,A dragon fruit wearing karate belt in the snow,2,2061,euler,30,6.0,512,512,OK,5.6,prompt_0020_s2.png
+baseline,1.0,model_ema_675000s.pkl,20,A dragon fruit wearing karate belt in the snow,3,3061,euler,30,6.0,512,512,OK,5.6,prompt_0020_s3.png
+baseline,1.0,model_ema_675000s.pkl,21,A strawberry mug filled with white sesame seeds. The mug is floating in a dark chocolate sea.,0,62,euler,30,6.0,512,512,OK,5.6,prompt_0021_s0.png
+baseline,1.0,model_ema_675000s.pkl,21,A strawberry mug filled with white sesame seeds. The mug is floating in a dark chocolate sea.,1,1062,euler,30,6.0,512,512,OK,5.6,prompt_0021_s1.png
+baseline,1.0,model_ema_675000s.pkl,21,A strawberry mug filled with white sesame seeds. The mug is floating in a dark chocolate sea.,2,2062,euler,30,6.0,512,512,OK,5.6,prompt_0021_s2.png
+baseline,1.0,model_ema_675000s.pkl,21,A strawberry mug filled with white sesame seeds. The mug is floating in a dark chocolate sea.,3,3062,euler,30,6.0,512,512,OK,5.6,prompt_0021_s3.png
+baseline,1.0,model_ema_675000s.pkl,22,A brown bird and a blue bear,0,63,euler,30,6.0,512,512,OK,5.6,prompt_0022_s0.png
+baseline,1.0,model_ema_675000s.pkl,22,A brown bird and a blue bear,1,1063,euler,30,6.0,512,512,OK,5.6,prompt_0022_s1.png
+baseline,1.0,model_ema_675000s.pkl,22,A brown bird and a blue bear,2,2063,euler,30,6.0,512,512,OK,5.6,prompt_0022_s2.png
+baseline,1.0,model_ema_675000s.pkl,22,A brown bird and a blue bear,3,3063,euler,30,6.0,512,512,OK,5.6,prompt_0022_s3.png
+baseline,1.0,model_ema_675000s.pkl,23,One cat and two dogs sitting on the grass.,0,64,euler,30,6.0,512,512,OK,5.5,prompt_0023_s0.png
+baseline,1.0,model_ema_675000s.pkl,23,One cat and two dogs sitting on the grass.,1,1064,euler,30,6.0,512,512,OK,5.6,prompt_0023_s1.png
+baseline,1.0,model_ema_675000s.pkl,23,One cat and two dogs sitting on the grass.,2,2064,euler,30,6.0,512,512,OK,5.6,prompt_0023_s2.png
+baseline,1.0,model_ema_675000s.pkl,23,One cat and two dogs sitting on the grass.,3,3064,euler,30,6.0,512,512,OK,5.6,prompt_0023_s3.png
+baseline,1.0,model_ema_675000s.pkl,24,A sign that says ’NeurIPS’.,0,65,euler,30,6.0,512,512,OK,5.6,prompt_0024_s0.png
+baseline,1.0,model_ema_675000s.pkl,24,A sign that says ’NeurIPS’.,1,1065,euler,30,6.0,512,512,OK,5.6,prompt_0024_s1.png
+baseline,1.0,model_ema_675000s.pkl,24,A sign that says ’NeurIPS’.,2,2065,euler,30,6.0,512,512,OK,5.6,prompt_0024_s2.png
+baseline,1.0,model_ema_675000s.pkl,24,A sign that says ’NeurIPS’.,3,3065,euler,30,6.0,512,512,OK,5.6,prompt_0024_s3.png
+baseline,1.0,model_ema_675000s.pkl,25,A small blue book sitting on a large red book.,0,66,euler,30,6.0,512,512,OK,5.6,prompt_0025_s0.png
+baseline,1.0,model_ema_675000s.pkl,25,A small blue book sitting on a large red book.,1,1066,euler,30,6.0,512,512,OK,5.6,prompt_0025_s1.png
+baseline,1.0,model_ema_675000s.pkl,25,A small blue book sitting on a large red book.,2,2066,euler,30,6.0,512,512,OK,5.6,prompt_0025_s2.png
+baseline,1.0,model_ema_675000s.pkl,25,A small blue book sitting on a large red book.,3,3066,euler,30,6.0,512,512,OK,5.6,prompt_0025_s3.png
+baseline,1.0,model_ema_675000s.pkl,26,A blue coloured pizza.,0,67,euler,30,6.0,512,512,OK,5.6,prompt_0026_s0.png
+baseline,1.0,model_ema_675000s.pkl,26,A blue coloured pizza.,1,1067,euler,30,6.0,512,512,OK,5.6,prompt_0026_s1.png
+baseline,1.0,model_ema_675000s.pkl,26,A blue coloured pizza.,2,2067,euler,30,6.0,512,512,OK,5.6,prompt_0026_s2.png
+baseline,1.0,model_ema_675000s.pkl,26,A blue coloured pizza.,3,3067,euler,30,6.0,512,512,OK,5.5,prompt_0026_s3.png
+baseline,1.0,model_ema_675000s.pkl,27,A wine glass on top of a dog.,0,68,euler,30,6.0,512,512,OK,5.6,prompt_0027_s0.png
+baseline,1.0,model_ema_675000s.pkl,27,A wine glass on top of a dog.,1,1068,euler,30,6.0,512,512,OK,5.6,prompt_0027_s1.png
+baseline,1.0,model_ema_675000s.pkl,27,A wine glass on top of a dog.,2,2068,euler,30,6.0,512,512,OK,5.6,prompt_0027_s2.png
+baseline,1.0,model_ema_675000s.pkl,27,A wine glass on top of a dog.,3,3068,euler,30,6.0,512,512,OK,5.6,prompt_0027_s3.png
+baseline,1.0,model_ema_675000s.pkl,28,A pear cut into seven pieces,0,69,euler,30,6.0,512,512,OK,5.6,prompt_0028_s0.png
+baseline,1.0,model_ema_675000s.pkl,28,A pear cut into seven pieces,1,1069,euler,30,6.0,512,512,OK,5.6,prompt_0028_s1.png
+baseline,1.0,model_ema_675000s.pkl,28,A pear cut into seven pieces,2,2069,euler,30,6.0,512,512,OK,5.6,prompt_0028_s2.png
+baseline,1.0,model_ema_675000s.pkl,28,A pear cut into seven pieces,3,3069,euler,30,6.0,512,512,OK,5.6,prompt_0028_s3.png
+baseline,1.0,model_ema_675000s.pkl,29,A photo of a confused grizzly bear,0,70,euler,30,6.0,512,512,OK,5.6,prompt_0029_s0.png
+baseline,1.0,model_ema_675000s.pkl,29,A photo of a confused grizzly bear,1,1070,euler,30,6.0,512,512,OK,5.6,prompt_0029_s1.png
+baseline,1.0,model_ema_675000s.pkl,29,A photo of a confused grizzly bear,2,2070,euler,30,6.0,512,512,OK,5.6,prompt_0029_s2.png
+baseline,1.0,model_ema_675000s.pkl,29,A photo of a confused grizzly bear,3,3070,euler,30,6.0,512,512,OK,5.6,prompt_0029_s3.png
+baseline,1.0,model_ema_675000s.pkl,30,"A small vessel propelled on water arranged in a ring. in calculus class. by oars, sails, or an engine.",0,71,euler,30,6.0,512,512,OK,5.5,prompt_0030_s0.png
+baseline,1.0,model_ema_675000s.pkl,30,"A small vessel propelled on water arranged in a ring. in calculus class. by oars, sails, or an engine.",1,1071,euler,30,6.0,512,512,OK,5.5,prompt_0030_s1.png
+baseline,1.0,model_ema_675000s.pkl,30,"A small vessel propelled on water arranged in a ring. in calculus class. by oars, sails, or an engine.",2,2071,euler,30,6.0,512,512,OK,5.6,prompt_0030_s2.png
+baseline,1.0,model_ema_675000s.pkl,30,"A small vessel propelled on water arranged in a ring. in calculus class. by oars, sails, or an engine.",3,3071,euler,30,6.0,512,512,OK,5.6,prompt_0030_s3.png
+baseline,1.0,model_ema_675000s.pkl,31,A chrome-plated cat sculpture placed on a Persian rug.,0,72,euler,30,6.0,512,512,OK,5.6,prompt_0031_s0.png
+baseline,1.0,model_ema_675000s.pkl,31,A chrome-plated cat sculpture placed on a Persian rug.,1,1072,euler,30,6.0,512,512,OK,5.6,prompt_0031_s1.png
+baseline,1.0,model_ema_675000s.pkl,31,A chrome-plated cat sculpture placed on a Persian rug.,2,2072,euler,30,6.0,512,512,OK,5.6,prompt_0031_s2.png
+baseline,1.0,model_ema_675000s.pkl,31,A chrome-plated cat sculpture placed on a Persian rug.,3,3072,euler,30,6.0,512,512,OK,5.6,prompt_0031_s3.png
+baseline,1.0,model_ema_675000s.pkl,32,Android Mascot made from bamboo.,0,73,euler,30,6.0,512,512,OK,5.6,prompt_0032_s0.png
+baseline,1.0,model_ema_675000s.pkl,32,Android Mascot made from bamboo.,1,1073,euler,30,6.0,512,512,OK,5.6,prompt_0032_s1.png
+baseline,1.0,model_ema_675000s.pkl,32,Android Mascot made from bamboo.,2,2073,euler,30,6.0,512,512,OK,5.6,prompt_0032_s2.png
+baseline,1.0,model_ema_675000s.pkl,32,Android Mascot made from bamboo.,3,3073,euler,30,6.0,512,512,OK,5.6,prompt_0032_s3.png
+baseline,1.0,model_ema_675000s.pkl,33,Intricate origami of a fox and a unicorn in a snowy forest.,0,74,euler,30,6.0,512,512,OK,5.6,prompt_0033_s0.png
+baseline,1.0,model_ema_675000s.pkl,33,Intricate origami of a fox and a unicorn in a snowy forest.,1,1074,euler,30,6.0,512,512,OK,5.6,prompt_0033_s1.png
+baseline,1.0,model_ema_675000s.pkl,33,Intricate origami of a fox and a unicorn in a snowy forest.,2,2074,euler,30,6.0,512,512,OK,5.6,prompt_0033_s2.png
+baseline,1.0,model_ema_675000s.pkl,33,Intricate origami of a fox and a unicorn in a snowy forest.,3,3074,euler,30,6.0,512,512,OK,5.6,prompt_0033_s3.png
+baseline,1.0,model_ema_675000s.pkl,34,A transparent sculpture of a duck made out of glass.,0,75,euler,30,6.0,512,512,OK,5.6,prompt_0034_s0.png
+baseline,1.0,model_ema_675000s.pkl,34,A transparent sculpture of a duck made out of glass.,1,1075,euler,30,6.0,512,512,OK,5.6,prompt_0034_s1.png
+baseline,1.0,model_ema_675000s.pkl,34,A transparent sculpture of a duck made out of glass.,2,2075,euler,30,6.0,512,512,OK,5.6,prompt_0034_s2.png
+baseline,1.0,model_ema_675000s.pkl,34,A transparent sculpture of a duck made out of glass.,3,3075,euler,30,6.0,512,512,OK,5.6,prompt_0034_s3.png
+baseline,1.0,model_ema_675000s.pkl,35,A raccoon wearing a cowboy hat and black leather jacket is behind the backyard window. Rain droplets on the window,0,76,euler,30,6.0,512,512,OK,5.6,prompt_0035_s0.png
+baseline,1.0,model_ema_675000s.pkl,35,A raccoon wearing a cowboy hat and black leather jacket is behind the backyard window. Rain droplets on the window,1,1076,euler,30,6.0,512,512,OK,5.6,prompt_0035_s1.png
+baseline,1.0,model_ema_675000s.pkl,35,A raccoon wearing a cowboy hat and black leather jacket is behind the backyard window. Rain droplets on the window,2,2076,euler,30,6.0,512,512,OK,5.6,prompt_0035_s2.png
+baseline,1.0,model_ema_675000s.pkl,35,A raccoon wearing a cowboy hat and black leather jacket is behind the backyard window. Rain droplets on the window,3,3076,euler,30,6.0,512,512,OK,5.6,prompt_0035_s3.png
+baseline,1.0,model_ema_675000s.pkl,36,A bucket bag made of blue suede. The bag is decorated with intricate golden paisley patterns. The handle of the bag is made of rubies and pearls.,0,77,euler,30,6.0,512,512,OK,5.6,prompt_0036_s0.png
+baseline,1.0,model_ema_675000s.pkl,36,A bucket bag made of blue suede. The bag is decorated with intricate golden paisley patterns. The handle of the bag is made of rubies and pearls.,1,1077,euler,30,6.0,512,512,OK,5.6,prompt_0036_s1.png
+baseline,1.0,model_ema_675000s.pkl,36,A bucket bag made of blue suede. The bag is decorated with intricate golden paisley patterns. The handle of the bag is made of rubies and pearls.,2,2077,euler,30,6.0,512,512,OK,5.6,prompt_0036_s2.png
+baseline,1.0,model_ema_675000s.pkl,36,A bucket bag made of blue suede. The bag is decorated with intricate golden paisley patterns. The handle of the bag is made of rubies and pearls.,3,3077,euler,30,6.0,512,512,OK,5.6,prompt_0036_s3.png
+baseline,1.0,model_ema_675000s.pkl,37,A wall in a royal castle. There are two paintings on the wall. The one on the left is a detailed oil painting of the royal raccoon king. The one on the right is a detailed oil painting of the royal raccoon queen.,0,78,euler,30,6.0,512,512,OK,5.6,prompt_0037_s0.png
+baseline,1.0,model_ema_675000s.pkl,37,A wall in a royal castle. There are two paintings on the wall. The one on the left is a detailed oil painting of the royal raccoon king. The one on the right is a detailed oil painting of the royal raccoon queen.,1,1078,euler,30,6.0,512,512,OK,5.6,prompt_0037_s1.png
+baseline,1.0,model_ema_675000s.pkl,37,A wall in a royal castle. There are two paintings on the wall. The one on the left is a detailed oil painting of the royal raccoon king. The one on the right is a detailed oil painting of the royal raccoon queen.,2,2078,euler,30,6.0,512,512,OK,5.6,prompt_0037_s2.png
+baseline,1.0,model_ema_675000s.pkl,37,A wall in a royal castle. There are two paintings on the wall. The one on the left is a detailed oil painting of the royal raccoon king. The one on the right is a detailed oil painting of the royal raccoon queen.,3,3078,euler,30,6.0,512,512,OK,5.6,prompt_0037_s3.png
+baseline,1.0,model_ema_675000s.pkl,38,A group of teddy bears in suits in a corporate office celebrating the birthday of their friend. There is a pizza cake on the desk,0,79,euler,30,6.0,512,512,OK,5.6,prompt_0038_s0.png
+baseline,1.0,model_ema_675000s.pkl,38,A group of teddy bears in suits in a corporate office celebrating the birthday of their friend. There is a pizza cake on the desk,1,1079,euler,30,6.0,512,512,OK,5.6,prompt_0038_s1.png
+baseline,1.0,model_ema_675000s.pkl,38,A group of teddy bears in suits in a corporate office celebrating the birthday of their friend. There is a pizza cake on the desk,2,2079,euler,30,6.0,512,512,OK,5.6,prompt_0038_s2.png
+baseline,1.0,model_ema_675000s.pkl,38,A group of teddy bears in suits in a corporate office celebrating the birthday of their friend. There is a pizza cake on the desk,3,3079,euler,30,6.0,512,512,OK,5.6,prompt_0038_s3.png
+baseline,1.0,model_ema_675000s.pkl,39,A chrome-plated duck with a golden beak arguing with an angry turtle in a forest.,0,80,euler,30,6.0,512,512,OK,5.6,prompt_0039_s0.png
+baseline,1.0,model_ema_675000s.pkl,39,A chrome-plated duck with a golden beak arguing with an angry turtle in a forest.,1,1080,euler,30,6.0,512,512,OK,5.6,prompt_0039_s1.png
+baseline,1.0,model_ema_675000s.pkl,39,A chrome-plated duck with a golden beak arguing with an angry turtle in a forest.,2,2080,euler,30,6.0,512,512,OK,5.6,prompt_0039_s2.png
+baseline,1.0,model_ema_675000s.pkl,39,A chrome-plated duck with a golden beak arguing with an angry turtle in a forest.,3,3080,euler,30,6.0,512,512,OK,5.6,prompt_0039_s3.png
+baseline,1.0,model_ema_675000s.pkl,40,"A photo of a person with the head of a cow, wearing a tuxedo and black bowtie. Beach wallpaper in the background.",0,81,euler,30,6.0,512,512,OK,5.6,prompt_0040_s0.png
+baseline,1.0,model_ema_675000s.pkl,40,"A photo of a person with the head of a cow, wearing a tuxedo and black bowtie. Beach wallpaper in the background.",1,1081,euler,30,6.0,512,512,OK,5.6,prompt_0040_s1.png
+baseline,1.0,model_ema_675000s.pkl,40,"A photo of a person with the head of a cow, wearing a tuxedo and black bowtie. Beach wallpaper in the background.",2,2081,euler,30,6.0,512,512,OK,5.6,prompt_0040_s2.png
+baseline,1.0,model_ema_675000s.pkl,40,"A photo of a person with the head of a cow, wearing a tuxedo and black bowtie. Beach wallpaper in the background.",3,3081,euler,30,6.0,512,512,OK,5.6,prompt_0040_s3.png

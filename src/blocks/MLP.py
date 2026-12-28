@@ -1,8 +1,18 @@
 import torch
 from torch import nn
-from xformers.ops.swiglu_op import SwiGLU
+import torch.nn.functional as F
 
 
+class SwiGLU(nn.Module):
+    def __init__(self, in_features, hidden_features, out_features, bias=True):
+        super().__init__()
+        self.w12 = nn.Linear(in_features, hidden_features * 2, bias=bias)
+        self.w3 = nn.Linear(hidden_features, out_features, bias=bias)
+
+    def forward(self, x):
+        x1, x2 = self.w12(x).chunk(2, dim=-1)
+        hidden = F.silu(x1) * x2
+        return self.w3(hidden)
 
 class MLP(nn.Module):
     def __init__(self, dim, hidden_scale=4.0, act="swiglu"):

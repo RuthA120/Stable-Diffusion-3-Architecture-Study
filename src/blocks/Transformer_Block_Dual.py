@@ -5,10 +5,8 @@ import sys
 sys.path.append("./")
 
 from src.blocks.Attention import Attention
-from src.blocks.MLP import MLP
+from src.blocks.MLP import MLP, SwiGLU
 from src.blocks.Norm import Norm
-from xformers.ops.swiglu_op import SwiGLU
-
 
 
 class Transformer_Block_Dual(nn.Module):

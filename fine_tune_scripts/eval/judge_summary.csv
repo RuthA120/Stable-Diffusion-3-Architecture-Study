@@ -1,0 +1,7 @@
+run_tag,time_shift,n_images,adherence_mean,adherence_sem,appeal_mean,appeal_sem,hallucination_count_mean,hallucination_count_sem
+baseline,1.0,80,6.988,0.371,6.062,0.257,0.625,0.084
+baseline,2.0,80,7.238,0.361,6.9,0.207,0.612,0.088
+control,1.0,80,6.875,0.366,6.188,0.256,0.662,0.101
+control,2.0,80,7.262,0.37,7.1,0.201,0.662,0.094
+shifted,1.0,80,6.6,0.372,5.8,0.293,0.612,0.088
+shifted,2.0,80,7.15,0.36,6.75,0.218,0.662,0.104

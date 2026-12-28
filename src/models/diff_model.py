@@ -20,8 +20,6 @@ from tqdm import tqdm
 
 
 
-
-
 class ImagePositionalEncoding(nn.Module):
     """
     Adds sinusoidal positional encoding to a tensor.
